@@ -21,6 +21,9 @@
 4. **wechat-style-profiler**
 从你的 3-10 篇历史文章里，提炼出你的文风 DNA。提炼一次，长期迭代和复用。
 
+5. **thesis-word-formatter**
+面向大学生毕业论文的 Word 排版 Skill。优先读取学校模板、学院规范或往届样例，再对论文做目录、页码、标题层级、图表题注、参考文献、附录等格式检查和整理；如果用户明确没有模板，再退回通用规则。
+
 ## Skill 目录结构
 
 ```text
@@ -38,11 +41,15 @@ wechat-skills/
 │   ├── SKILL.md
 │   ├── agents/
 │   └── references/
-└── wechat-style-profiler/
+├── wechat-style-profiler/
+│   ├── SKILL.md
+│   ├── agents/
+│   ├── references/
+│   └── scripts/
+└── thesis-word-formatter/
     ├── SKILL.md
     ├── agents/
-    ├── references/
-    └── scripts/
+    └── references/
 ```
 
 ## 怎么用
