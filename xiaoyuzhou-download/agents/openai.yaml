@@ -1,0 +1,3 @@
+display_name: 小宇宙音频下载
+short_description: 从小宇宙播客单集链接提取并下载音频文件。
+default_prompt: 下载这个小宇宙播客单集的音频。
