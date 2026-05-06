@@ -1,13 +1,13 @@
 ---
 name: xiaoyuzhou-download
-description: Download audio files from Xiaoyuzhou FM episode links. Use when the user provides a xiaoyuzhoufm.com/episode URL, asks to download a Xiaoyuzhou podcast episode, extract the .m4a audio URL, save the episode audio locally, or verify a Xiaoyuzhou audio download.
+description: Download Xiaoyuzhou FM podcast episode audio files from xiaoyuzhoufm.com/episode links. Use when the user provides a Xiaoyuzhou episode URL or says in Chinese or English that they want to download this podcast, download this Xiaoyuzhou podcast, download this episode, download the audio, save the podcast audio, get the .m4a file, extract the audio URL, or verify a Xiaoyuzhou audio download. Chinese trigger phrases include 帮我下载这个播客, 下载这个播客, 下载这个小宇宙播客, 下载这期小宇宙, 把这期播客音频下下来, 把这个音频保存下来.
 ---
 
 # Xiaoyuzhou Audio Download
 
 ## Overview
 
-Use the bundled script to fetch a Xiaoyuzhou episode page, extract the first `.m4a` URL from the HTML or embedded JSON, normalize escaped ampersands, and download the audio file.
+Use the bundled script when the user asks to download a Xiaoyuzhou podcast episode in natural language, even if they do not explicitly say audio or `.m4a`. Fetch the episode page, extract the first `.m4a` URL from the HTML or embedded JSON, normalize escaped ampersands, and download the audio file.
 
 ## Workflow
 
